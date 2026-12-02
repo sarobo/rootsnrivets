@@ -6,12 +6,16 @@
     <meta name="google-site-verification" content="OFg7FweY97cdSVksKtiMmpxZY4EEZwDOFqnv_D66X-o" />
     <meta name="p:domain_verify" content="6d46c4c5ecd38fd7dee20fd06b87b4f7"/>
     <title>Roots & Rivets</title>
-    <style>
+   <style>
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -35,6 +39,16 @@
             padding: 2rem;
             width: 100%;
             border-bottom: 2px solid #5c4033;
+        }
+
+        .brand-logo {
+            width: 72px;
+            height: 72px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid #5c4033;
+            margin-bottom: 0.85rem;
+            display: block;
         }
 
         .brand-title {
@@ -83,6 +97,10 @@
             margin: 0 auto;
         }
 
+        .section-block {
+            margin-bottom: 3rem;
+        }
+
         .section-title {
             color: #d2b48c;
             font-size: 1.5rem;
@@ -97,7 +115,7 @@
             gap: 1.5rem;
         }
 
-        /* Product Tile - Specific Digital Product Blueprint Theme */
+        /* Standard Brand Tile - Core Heritage & Woodcraft Theme */
         .card {
             background-color: #12352b;
             border: 2px solid #5c4033;
@@ -113,6 +131,7 @@
             transform: translateY(-2px);
         }
 
+        /* Product Tile - Specific Digital Product Blueprint Theme */
         .card.featured-product {
             background-color: #f4f7f6;
             border: 2px solid #b0c4de;
@@ -151,6 +170,7 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.5px;
+            white-space: nowrap;
         }
 
         .card-text {
@@ -159,6 +179,25 @@
             line-height: 1.6;
             margin-bottom: 1.5rem;
             flex-grow: 1;
+        }
+
+        /* Responsive Vertical Short Embed Container */
+        .short-embed-wrapper {
+            width: 100%;
+            max-width: 280px;
+            margin: 0 auto 1.25rem auto;
+            aspect-ratio: 9 / 16;
+            border-radius: 6px;
+            overflow: hidden;
+            border: 2px solid #5c4033;
+            background-color: #1b4d3e;
+        }
+
+        .short-embed-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
         }
 
         /* Buy Button Enhancements */
@@ -202,6 +241,7 @@
 
         .btn-secondary:hover {
             background-color: #a67c1e;
+            color: #f7e7ce;
         }
 
         /* Footer info */
@@ -234,6 +274,11 @@
                 border-bottom: none;
                 border-right: 2px solid #5c4033;
                 padding: 2.5rem 1.5rem;
+            }
+
+            .brand-logo {
+                width: 84px;
+                height: 84px;
             }
 
             .nav-links {
@@ -270,64 +315,97 @@
     <div class="app-container">
         <!-- Sidebar Navigation -->
         <aside class="sidebar">
+            <img src="./Logo-1.png" alt="Roots & Rivets Logo" class="brand-logo">
             <div class="brand-title">Roots & Rivets</div>
             <div class="brand-subtitle">Building practical tools, systems, stories and projects.</div>
             <nav>
                 <ul class="nav-links">
-                    <li><a href="#" class="active">Home</a></li>
-                    <li><a href="#">Products</a></li>
-                    <li><a href="#">Stories</a></li>
+                    <li><a href="#top" class="active">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#stories">Stories</a></li>
                 </ul>
             </nav>
         </aside>
 
         <!-- Main Content Area -->
-        <main class="main-content">
-            <h2 class="section-title">Available Now</h2>
-            
-            <div class="grid-container">
-                <!-- Project Starter Pack Tile -->
-                <div class="card featured-product">
-                    <div>
-                        <div class="card-title">
-                            Project Starter Pack
-                            <span class="badge">Digital Kit</span>
+        <main id="top" class="main-content">
+            <!-- Products Section -->
+            <section id="products" class="section-block">
+                <h2 class="section-title">Available Now</h2>
+                
+                <div class="grid-container">
+                    <!-- Project Starter Pack Tile -->
+                    <div class="card featured-product">
+                        <div>
+                            <div class="card-title">
+                                Project Starter Pack
+                                <span class="badge">Digital Kit</span>
+                            </div>
+                            <p class="card-text">
+                                A complete project management toolkit for freelancers, consultants, small business owners, startup founders and project coordinators. Simplify your setup and optimize delivery channels effortlessly.
+                            </p>
                         </div>
-                        <p class="card-text">
-                            A complete project management toolkit for freelancers, consultants, small business owners, startup founders and project coordinators. Simplify your setup and optimize delivery channels effortlessly.
-                        </p>
+                        <a href="https://payhip.com/b/VduiQ" target="_blank" class="btn-buy">Buy Now</a>
                     </div>
-                    <a href="https://payhip.com/b/VduiQ" target="_blank" class="btn-buy">Buy Now</a>
-                </div>
 
-                <!-- Project Status Report Tile -->
-                <div class="card featured-product">
-                    <div>
-                        <div class="card-title">
-                            Project Status Report
-                            <span class="badge">Digital Template</span>
+                    <!-- Project Status Report Tile -->
+                    <div class="card featured-product">
+                        <div>
+                            <div class="card-title">
+                                Project Status Report
+                                <span class="badge">Digital Template</span>
+                            </div>
+                            <p class="card-text">
+                                A structured, easy-to-use template for tracking and communicating project progress, milestones, risks, and health updates with stakeholders.
+                            </p>
                         </div>
-                        <p class="card-text">
-                            A structured, easy-to-use template for tracking and communicating project progress, milestones, risks, and health updates with stakeholders.
-                        </p>
+                        <a href="https://payhip.com/b/9Qybi" target="_blank" class="btn-buy">FREE</a>
                     </div>
-                    <a href="https://payhip.com/b/9Qybi" target="_blank" class="btn-buy">FREE</a>
-                </div>
 
-                <!-- Secondary Placeholder System Container -->
-                <div class="card">
-                    <div>
-                        <div class="card-title">
-                            Platform Status
-                            <span class="badge" style="background-color: #5c4033; color: #d2b48c;">Dev Mode</span>
+                    <!-- Secondary Placeholder System Container -->
+                    <div class="card">
+                        <div>
+                            <div class="card-title">
+                                Platform Status
+                                <span class="badge" style="background-color: #5c4033; color: #d2b48c;">Dev Mode</span>
+                            </div>
+                            <p class="card-text">
+                                Our primary production environment is currently undergoing major core system refinements. Check back soon for updated modules.
+                            </p>
                         </div>
-                        <p class="card-text">
-                            Our primary production environment is currently undergoing major core system refinements. Check back soon for updated modules.
-                        </p>
+                        <a href="mailto:rootsnrivets@gmail.com" class="btn-secondary">Inquire Now</a>
                     </div>
-                    <a href="mailto:rootsnrivets@gmail.com" class="btn-secondary">Inquire Now</a>
                 </div>
-            </div>
+            </section>
+
+            <!-- Stories Section -->
+            <section id="stories" class="section-block">
+                <h2 class="section-title">Stories</h2>
+
+                <div class="grid-container">
+                    <!-- YouTube Short Tile -->
+                    <div class="card">
+                        <div>
+                            <div class="card-title">
+                                Empty Land to a Stunning Modern Mansion
+                                <span class="badge">Short</span>
+                            </div>
+                            <div class="short-embed-wrapper">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/Y7QllKsXbo0" 
+                                    title="Empty Land to a Stunning Modern Mansion! | Construction Timelapse" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                            <p class="card-text">
+                                Watch an empty plot of land transform step-by-step—from initial groundwork and foundation to structural framing, timber accents, and finished landscaping.
+                            </p>
+                        </div>
+                        <a href="http://www.youtube.com/watch?v=Y7QllKsXbo0" target="_blank" class="btn-secondary">Watch on YouTube</a>
+                    </div>
+                </div>
+            </section>
 
             <!-- Footer Details -->
             <footer class="footer-note">
